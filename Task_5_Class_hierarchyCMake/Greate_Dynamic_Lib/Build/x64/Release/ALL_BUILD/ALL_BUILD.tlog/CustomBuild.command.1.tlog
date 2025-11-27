@@ -1,0 +1,10 @@
+^C:\USERS\SALOKHIN_MA\DESKTOP\C++\CMAKE_LIBRARIES\TASK_5_CLASS_HIERARCHYCMAKE\GREATE_DYNAMIC_LIB\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/Salokhin_MA/Desktop/C++/CMake_libraries/Task_5_Class_hierarchyCMake/Greate_Dynamic_Lib -BC:/Users/Salokhin_MA/Desktop/C++/CMake_libraries/Task_5_Class_hierarchyCMake/Greate_Dynamic_Lib/Build --check-stamp-file C:/Users/Salokhin_MA/Desktop/C++/CMake_libraries/Task_5_Class_hierarchyCMake/Greate_Dynamic_Lib/Build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

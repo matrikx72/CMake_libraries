@@ -1,0 +1,8 @@
+cmake_minimum_required (VERSION 4.0)
+project (Dynamic_lib VERSION 0.1 LANGUAGES CXX)
+message (STATUS "Project name: " ${PROJECT_NAME})
+message (STATUS "Project version: " ${PROJECT_VERSION})
+set(CMAKE_RUNTIME_OUTPUT_DIRECTORY ../bin)
+set(CMAKE_ARCHIVE_OUTPUT_DIRECTORY ../lib)
+add_library(Dynamic_lib SHARED) 
+target_sources(Dynamic_lib PRIVATE src/Leaver.cpp src/Leaver.h) 

@@ -1,0 +1,11 @@
+cmake_minimum_required (VERSION 4.0)
+project (Class_hierarchy VERSION 0.1 LANGUAGES CXX)
+message (STATUS "Project name: " ${PROJECT_NAME})
+message (STATUS "Project version: " ${PROJECT_VERSION})
+set(CMAKE_RUNTIME_OUTPUT_DIRECTORY ../bin)
+set(CMAKE_ARCHIVE_OUTPUT_DIRECTORY ../lib)
+add_library(Class_hierarchy SHARED) 
+target_compile_definitions(Class_hierarchy PRIVATE SHAPESLIBRARYDYNAMIC_EXPORT)
+target_include_directories(Class_hierarchy PUBLIC includes)
+target_sources(Class_hierarchy PRIVATE src/Shapes.cpp src/Triangle.cpp src/Quadrilateral.cpp)
+
